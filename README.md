@@ -34,4 +34,4 @@
 	</table>
 </center>
 
-- Link báo cáo: [abc](xyz)
+- Link báo cáo: https://drive.google.com/drive/folders/1J2zJ-0mjWoe82DdCsEnmkWtrl6B0eKrK
